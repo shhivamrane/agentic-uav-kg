@@ -1,0 +1,12 @@
+{
+ "utility_autonomous": 0.4635,
+ "utility_full_sharing": 0.5793,
+ "budget_50pct_gap": 0.0490625,
+ "budget_90pct_gap": 0.19775,
+ "config": {
+  "steps": 60000,
+  "seeds": 3,
+  "eval_episodes": 50,
+  "reps_exp3": 20
+ }
+}

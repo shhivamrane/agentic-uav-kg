@@ -1,0 +1,21 @@
+{
+ "queries": 6,
+ "cap_per_query": 3000,
+ "raw": 18000,
+ "unique_doi": 13418,
+ "after_retraction_year": 13376,
+ "title_screen": 3073,
+ "with_5_refs": 2701,
+ "coupled": 1954,
+ "isolates": 747,
+ "communities": 51,
+ "modularity": 0.48,
+ "clusters_ge30": 10,
+ "papers_in_big": 1831,
+ "coded_studies": 114,
+ "coded_titles": 111,
+ "coded_in_harvest": 42,
+ "coded_pass_screen": 41,
+ "coded_in_cluster": 37,
+ "coded_eligible": 62
+}

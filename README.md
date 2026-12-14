@@ -39,3 +39,10 @@ Coding round v1 was prepared with LLM assistance from titles, abstracts and the 
 ## Licence
 
 **To be chosen by the authors** (CC BY 4.0 is common for survey data).
+
+## Bibliometric layer (Section 3.5, Fig. "timeline")
+
+`outputs/bibliometric/` holds the Crossref-based map of the field used for the coverage check:
+`bibliometric_funnel.json` (screening counts), `bibliometric_corpus.csv` (2,701 screened papers with cluster ids; cluster k in the file is C(k+1) in the paper),
+`bibliometric_clusters.csv` (the ten clusters of 30+ papers, with the number of coded studies in each) and the timeline figure.
+`scripts/bibliometric_layer.py` repeats the harvest; Crossref's index changes, so a re-run gives slightly different counts.

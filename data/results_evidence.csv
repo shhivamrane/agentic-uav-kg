@@ -1,0 +1,23 @@
+key,task,result,setting
+Son23b,Drone racing,Peak 12 g and 108 km/h; RL beats optimal control,Real
+Pen22,Minimum-time flight in clutter,100\% success vs.~40\%; up to 19\% better,"Real, 42 km/h"
+Esc23,End-to-end control,Transfer after 18 s of training on a laptop,Real Crazyflie
+Che24i,Trajectory tracking,Over 50\% lower tracking error than RL baselines,Real Crazyflie
+Bhn21,Fixed-wing attitude,Comparable to ArduPlane PID from 3 min of data,Field flights
+Zha24i,Adaptive control,"Mass range 3.7×, propeller constants over 100×",Real
+Zho26d,Meta-RL agile flight,Mass change up to 66.7\%; 70\% thrust loss on one rotor,Real
+Lam19,Model-based hover,Hover up to 6 s from 3 min of data,Real
+Hua23b,Swarm avoidance,32 robots at 80\% obstacle density (sim); 8 robots real,"Simulation, real"
+Che24,Pursuit--evasion,100\% capture in unseen scenarios,"Simulation, real"
+Shi21,Drone-cell networks,40\% throughput gain over non-learning scheme,Simulation
+Hu20b,Drone base stations,53.2\% more coverage; up to 53.8\% faster adaptation,Simulation
+Che23i,Federated data collection,About three orders of magnitude less real experience,Simulation
+Eld26,Meta-offline trajectory,Over 50\% higher return on new objectives,Simulation
+Hic22,Attack on DDPG guidance,Completion 97\% to 35\%; detector accuracy 91\%,Simulation
+Pan25d,Spoofing-robust navigation,99--100\% success vs.~20--24\% for best baseline,Simulation
+Zon26b,Separation under GNSS loss,90\% fewer near mid-air collisions,Simulation
+Hu26b,CBF-targeted PPO,"+11.3 points over PPO, +22.5 over post-hoc shield","Simulation, real"
+Liu26d,LLM-guided multi-UAV search,71.4\% less search time,Simulation
+Cai25,Aerial VLN (FlightGPT),+9.22 points success in unseen environments,Simulation
+Hu25c,Training-free aerial VLN,+63 points over previous best on benchmark,"Simulation, real"
+Sau25,LLM mission planning,"93\% success, about 97 s per mission",Simulation
